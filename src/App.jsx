@@ -6,7 +6,7 @@ function App() {
       <div className="watch">
         {/* Product Image */}
         <div className="watch-image">
-          <img src="/public/images.jfif" alt="Rolex Submariner Watch" />
+          <img src="/images.jfif" alt="Rolex Submariner Watch" />
         </div>
 
         {/* Product Information */}
